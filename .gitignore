@@ -1,0 +1,12 @@
+# Large Data and Model Files
+creditcard.csv
+fraud_model.pkl
+scaler.pkl
+
+# Python Cache and Environments
+__pycache__/
+venv/
+.env
+
+# System Files
+.DS_Store
